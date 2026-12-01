@@ -1,0 +1,8 @@
+#!/bin/sh
+# 打开 NVazen 更新器（图形界面），后台运行，不阻塞组件
+BIN="$(command -v nvazen-update 2>/dev/null)"
+if [ -z "$BIN" ] || [ ! -x "$BIN" ]; then
+    BIN="$HOME/.local/bin/nvazen-update"
+fi
+[ -x "$BIN" ] || exit 0
+setsid "$BIN" >/dev/null 2>&1 &

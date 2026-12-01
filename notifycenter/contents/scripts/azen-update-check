@@ -1,0 +1,36 @@
+#!/bin/sh
+# =============================================================================
+#  azen-update-check —— 给通知中心卡片用的“一键检查更新”
+#
+#  调用 nvazen_update（小写、shell 版）的 --check：
+#    退出码 0   = 已是最新
+#    退出码 100 = 有新版本
+#    其它       = 出错
+#
+#  输出格式（每行一条，方便 QML 解析）：
+#    STATUS=latest|update|error|missing
+#    LOG: <nvazen_update 的原始输出行>
+# =============================================================================
+
+UPD="$(command -v nvazen_update 2>/dev/null)"
+if [ -z "$UPD" ] || [ ! -x "$UPD" ]; then
+    UPD="$HOME/.local/bin/nvazen_update"
+fi
+
+if [ ! -x "$UPD" ]; then
+    echo "STATUS=missing"
+    echo "LOG: 找不到 nvazen_update"
+    exit 0
+fi
+
+out="$("$UPD" --check 2>&1)"
+rc=$?
+
+case "$rc" in
+    0)   echo "STATUS=latest" ;;
+    100) echo "STATUS=update" ;;
+    *)   echo "STATUS=error" ;;
+esac
+
+printf '%s\n' "$out" | sed '/^$/d; s/^/LOG: /'
+exit 0

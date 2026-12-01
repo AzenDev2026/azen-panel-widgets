@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+      http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <!-- 0 = 靠左, 1 = 居中, 2 = 靠右（Windows 10 风格） -->
+    <entry name="alignment" type="Int">
+      <default>2</default>
+      <min>0</min>
+      <max>2</max>
+    </entry>
+    <entry name="timeFormat" type="String">
+      <default>HH:mm</default>
+    </entry>
+    <entry name="showDate" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="dateFormat" type="String">
+      <default>ddd d MMM</default>
+    </entry>
+    <entry name="fontFamily" type="String">
+      <default>Noto Sans CJK SC</default>
+    </entry>
+    <entry name="fontSize" type="Int">
+      <default>12</default>
+      <min>6</min>
+      <max>32</max>
+    </entry>
+    <entry name="fontWeight" type="Int">
+      <default>700</default>
+      <min>100</min>
+      <max>900</max>
+    </entry>
+  </group>
+</kcfg>

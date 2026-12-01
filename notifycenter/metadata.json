@@ -1,0 +1,24 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "com.azen.notifycenter",
+        "Name": "Azen Notification Center",
+        "Description": "Windows 11 style notification center: notification history plus quick cards for a one-click NVazen update check and KDE news.",
+        "Category": "System",
+        "Icon": "notifications",
+        "Version": "1.1.0",
+        "License": "MIT",
+        "EnabledByDefault": true,
+        "Authors": [
+            {
+                "Name": "AzenDev2026"
+            }
+        ],
+        "Website": "https://github.com/AzenDev2026"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-KDE-PluginInfo-Name": "Azen Notification Center",
+    "X-KDE-PluginInfo-Author": "AzenDev2026",
+    "X-KDE-PluginInfo-Version": "1.1.0"
+}

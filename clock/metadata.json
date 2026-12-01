@@ -1,0 +1,24 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Id": "com.azen.clock",
+        "Name": "Azen Clock",
+        "Description": "Digital clock whose text can hug the left, center or right edge of the widget (right = Windows 10 style), with a compact month calendar in the popup.",
+        "Category": "Date and Time",
+        "Icon": "preferences-system-time",
+        "Version": "1.1.0",
+        "License": "MIT",
+        "EnabledByDefault": true,
+        "Authors": [
+            {
+                "Name": "AzenDev2026"
+            }
+        ],
+        "Website": "https://github.com/AzenDev2026"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-KDE-PluginInfo-Name": "Azen Clock",
+    "X-KDE-PluginInfo-Author": "AzenDev2026",
+    "X-KDE-PluginInfo-Version": "1.1.0"
+}
